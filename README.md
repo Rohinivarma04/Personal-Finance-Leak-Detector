@@ -1,16 +1,16 @@
-# Personal-Finance-Leak-Detector
-Personal Finance Leak Detector Dashboard using PowerBI
+Personal - Finance - Leak - Detector
 
-# Project Overview
-Personal Finance Leak Detector is an interactive dashboard developed using Power BI to track and analyze personal expenses and financial activities.
+Project Overview
 
-# Tools Used
+An interactive Power BI dashboard designed to track personal expenses, analyze spending patterns, and monitor savings.
+
+Tools Used
 - Power BI
 - Power Query
 - DAX
 - Excel
 
-# Key Features
+Key Features
 - Total Expenses
 - Net Balance
 - Total Transactions
@@ -18,10 +18,12 @@ Personal Finance Leak Detector is an interactive dashboard developed using Power
 - Expense Ratio
 - Highest Expense
 - Savings Rate
-- Interactive Charts and Slicers
+- Interactive charts and slicers
 
-# Project Objective
-To help users understand their spending habits, identify unnecessary expenses, and monitor their savings.
+Project Objective
 
-# Dashboard Preview
-Power BI dashboard screenshot is included in this repository.
+To help users understand their spending habits, identify unnecessary expenses, and manage their finances effectively.
+
+Dashboard Preview
+
+See "Dashboard.png" for the dashboard screenshot.
